@@ -1,6 +1,6 @@
-pipelines{
+pipeline{
   agent any
-  tools {maven 'Mavan-3.9'}
+  tools {maven 'Maven-3.9'}
   stages{
     stage('Checkout'){
       steps{
